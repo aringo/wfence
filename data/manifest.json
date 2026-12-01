@@ -1,15 +1,15 @@
 {
-  "archive_bytes": 12683153,
+  "archive_bytes": 12720345,
   "archive_filename": "wordfence-vulnerabilities-production.json.gz",
-  "archive_sha256": "aefc0bb179d2f7b9bcb0230ed291530041b83c856006fb21e43efca2232a3d1e",
+  "archive_sha256": "326b5a2bf0773b303919546b2e4e9a1820f7a91eb3bb66582756cd88ac0448fc",
   "attribution": "NOTICE.md",
-  "content_sha256": "c74c2595de180276a60ce92fd67cf67d574a76df60a67d3ed27006ec21a43c2e",
+  "content_sha256": "3cd19993b53c317a59c72aed404b3bc3a08e0485c59e9711c2ca1abad0fccb85",
   "feed": "production",
-  "fetched_at": "2026-11-30T16:57:58Z",
-  "record_count": 45268,
-  "records_with_canonical_link": 45268,
+  "fetched_at": "2026-12-01T07:44:36Z",
+  "record_count": 45398,
+  "records_with_canonical_link": 45398,
   "schedule": "every 12 hours",
   "source": "Wordfence Intelligence",
   "source_url": "https://www.wordfence.com/api/intelligence/v3/vulnerabilities/production",
-  "uncompressed_bytes": 135786612
+  "uncompressed_bytes": 136179812
 }
