@@ -10,7 +10,7 @@ This project claims no ownership of the vulnerability data and does not
 license it as its own work. It is redistributed pursuant to the Wordfence
 Intelligence Terms and Conditions.
 
-Snapshot: 46,398 records, retrieved 2026-12-12T20:45:45Z.
+Snapshot: 46,398 records, retrieved 2026-12-13T19:57:47Z.
 
 ---
 
