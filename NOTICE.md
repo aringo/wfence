@@ -10,7 +10,7 @@ This project claims no ownership of the vulnerability data and does not
 license it as its own work. It is redistributed pursuant to the Wordfence
 Intelligence Terms and Conditions.
 
-Snapshot: 46,961 records, retrieved 2026-12-31T22:40:41Z.
+Snapshot: 46,963 records, retrieved 2027-01-01T13:41:54Z.
 
 ---
 
@@ -24,9 +24,9 @@ reflects the attribution attached to the data actually being distributed.
 
 ## Disclosed licensors and Third-Party Materials
 
-- **Copyright 1999-2026 The MITRE Corporation**
+- **Copyright 1999-2027 The MITRE Corporation**
   - License: CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy. — <https://www.cve.org/Legal/TermsOfUse>
-- **Copyright 2012-2026 Defiant Inc.**
+- **Copyright 2012-2027 Defiant Inc.**
   - License: Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy. — <https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/>
 
 Third-Party Materials remain subject to the rights and licenses of their
